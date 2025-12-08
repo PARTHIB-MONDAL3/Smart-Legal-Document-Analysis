@@ -11,3 +11,5 @@ pandas
 sqlalchemy
 sentence-transformers
 python-dotenv
+extra-streamlit-components
+
