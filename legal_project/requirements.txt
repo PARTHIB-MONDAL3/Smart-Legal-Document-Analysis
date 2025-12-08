@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+chromadb
+pypdf2
+python-docx
+docx2txt
+pdfplumber
+tiktoken
+pandas
+sqlalchemy
+sentence-transformers
+python-dotenv
